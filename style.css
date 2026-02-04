@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.perent {
+    display: grid;
+    grid-template-columns: 500px 500px 500px;
+    grid-template-rows: 300px 300px 300px 300px 300px 300px;
+    gap: 20px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.child1 {
+    grid-column: span 3;
+    grid-row: span 2;
+    background-color: aquamarine;
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.child1,
+.g1 {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.child2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child2 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+.child3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child3 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+.child4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child4 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+.child5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child5 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+.child6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child6 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+.child7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.child7 img {
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+}
+
+p {
+    width: 90%;
+    font-weight: bold;
+}
+
+.p {
+    text-align: left;
+    padding-top: 5px;
+    font-weight: normal;
+}
